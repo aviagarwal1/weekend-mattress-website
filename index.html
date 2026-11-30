@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Weekend – Mattresses, pillows &amp; more</title>
+<meta name="description" content="Weekend makes mattresses and pillows built for comfort every day of the week. Explore Royal ET, Everyday, Hybrid, Hybrid Plus and Natura.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23af6834%22/><rect x=%2235%22 y=%2222%22 width=%2230%22 height=%2210%22 fill=%22%23eae0d4%22/><rect x=%2220%22 y=%2234%22 width=%2260%22 height=%2210%22/><rect x=%2220%22 y=%2248%22 width=%2260%22 height=%2210%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#af6834;--deep:#8f4f22;--cream:#eae0d4;--ink:#16100b;--sand:#f6f1ea;--mute:#5b4d42;--font:'Ubuntu',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.0625rem/1.6 var(--font);background:var(--sand);color:var(--ink);overflow-x:hidden}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(2.1rem,5.5vw,3.6rem);font-weight:700;margin-bottom:.9rem}
+p{max-width:58ch}
+section{padding:5.5rem 0}
+.btn{display:inline-block;background:var(--ink);color:var(--cream);font:700 1rem var(--font);padding:.9rem 1.6rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:#2c1f15;transform:translateY(-2px)}
+.btn.light{background:var(--cream);color:var(--ink)}
+.btn.light:hover{background:#fff}
+
+/* brand mark: cream block over two black bars */
+.mark{display:block}
+.mark i{display:block;height:var(--b,10px);background:var(--ink);margin-top:var(--g,4px)}
+.mark i:first-child{background:var(--cream);width:44%;margin:0 auto}
+.mark i:first-child+i{margin-top:0}
+
+header{position:sticky;top:0;z-index:10;background:var(--terra);color:var(--cream);padding-top:env(safe-area-inset-top,0)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font:700 1.65rem var(--font);letter-spacing:-.02em;color:var(--cream)}
+.brand .mark{width:34px;--b:6px;--g:2px}
+nav a{margin-left:1.5rem;text-decoration:none;font-weight:500}
+nav a:not(.btn):hover{text-decoration:underline}
+@media(max-width:700px){nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{background:var(--terra);color:var(--cream);padding:3.5rem 0 6rem;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(3.2rem,9vw,7rem);font-weight:700}
+.hero p{font-size:1.25rem;margin:1.5rem 0 2.2rem;color:var(--ink);font-weight:500}
+.frame{position:relative;margin:0 0 1.5rem 1.5rem}
+.frame::before{content:"";position:absolute;inset:1.5rem -1.5rem -1.5rem 1.5rem;background:var(--ink)}
+.frame img{position:relative;display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.frame .mark{position:absolute;left:-2.2rem;bottom:2.2rem;width:110px;--b:20px;--g:6px;z-index:2}
+.hero .in{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .frame{animation:rise .9s .2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:3rem}.frame{margin-right:1.5rem}}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--cream);overflow:hidden;padding:1.1rem 0;font:700 1.5rem var(--font);white-space:nowrap}
+.ticker div{display:inline-flex;animation:slide 28s linear infinite}
+.ticker span{display:inline-flex;align-items:center;gap:2.2rem;padding-right:2.2rem}
+.ticker .mark{width:26px;--b:5px;--g:2px}
+.ticker .mark i:not(:first-child){background:var(--terra)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* showcase */
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.6rem 0 2.4rem}
+.tabs button{font:700 1rem var(--font);padding:.7rem 1.3rem;background:transparent;border:3px solid var(--ink);color:var(--ink);cursor:pointer;transition:background .15s}
+.tabs button:hover{background:var(--cream)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--cream)}
+.show{display:grid;grid-template-columns:1.15fr .85fr;background:var(--cream);min-height:480px}
+.show .pic{position:relative;overflow:hidden;background:var(--terra)}
+.show .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:fade .5s both}
+@keyframes fade{from{opacity:0;transform:scale(1.04)}}
+.show .info{padding:2.6rem 2.2rem;display:flex;flex-direction:column;justify-content:center;gap:1.1rem;border-left:8px solid var(--terra)}
+.show h3{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:700}
+.show p{font-size:1.15rem;color:var(--mute)}
+.show .btn{align-self:flex-start}
+.next{font-size:.95rem;color:var(--mute)}
+@media(max-width:820px){.show{grid-template-columns:1fr}.show .pic{aspect-ratio:4/3}.show .info{border-left:0;border-top:8px solid var(--terra)}}
+
+/* layers */
+.layers{background:var(--terra);color:var(--cream)}
+.layers .wrap{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.layers p.lead{color:var(--ink);font-weight:500;font-size:1.15rem}
+.stack{display:flex;flex-direction:column;gap:10px}
+.stack button{font:700 1.15rem var(--font);text-align:left;padding:0 1.4rem;border:0;cursor:pointer;color:var(--cream);background:var(--ink);transition:transform .25s,background .25s,height .25s;height:62px}
+.stack button:first-child{background:var(--cream);color:var(--ink);width:70%;align-self:center}
+.stack button[aria-pressed="true"]{transform:translateX(14px);height:84px}
+.stack button:not(:first-child)[aria-pressed="true"]{background:#000}
+.detail{margin-top:1.6rem;background:var(--cream);color:var(--ink);padding:1.2rem 1.4rem;border-left:8px solid var(--ink);min-height:6.2rem}
+.detail b{display:block;font-size:1.25rem;margin-bottom:.2rem}
+@media(max-width:820px){.layers .wrap{grid-template-columns:1fr;gap:2.5rem}}
+
+/* more */
+.more .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.more ul{list-style:none;padding:0}
+.more li{padding:1.1rem 0;border-top:3px solid var(--ink);font-size:1.4rem;font-weight:700}
+.more li:last-child{border-bottom:3px solid var(--ink)}
+.more li span{display:block;font-size:1rem;font-weight:400;color:var(--mute)}
+@media(max-width:820px){.more .wrap{grid-template-columns:1fr}}
+
+/* closing */
+.close{background:var(--cream);text-align:center;padding:6rem 0}
+.close h2{font-size:clamp(2.6rem,8vw,6rem);max-width:14ch;margin:0 auto 1.8rem}
+.close .mark{width:90px;--b:16px;--g:5px;margin:0 auto 2rem}
+.close .mark i:first-child{background:var(--terra)}
+footer{background:var(--ink);color:var(--cream);padding:2rem 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Weekend home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>weekend</a>
+    <nav>
+      <a href="#models">Mattresses</a>
+      <a href="#layers">How they’re made</a>
+      <a href="#more">Pillows &amp; more</a>
+      <a class="btn light" href="#models">Enquire</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="in">
+        <h1>comfort has no days off!</h1>
+        <p>Mattresses, pillows and more, made for every night of the week.</p>
+        <a class="btn" href="#models">See our mattresses</a>
+      </div>
+      <div class="frame">
+        <img src="images/natura.jpg" alt="Weekend Natura mattress on a wooden bed in a sunny bedroom">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div id="tick"></div>
+  </div>
+
+  <section id="models">
+    <div class="wrap">
+      <h2>Find your Weekend</h2>
+      <p style="color:var(--mute)">Five mattresses. Pick one to see it up close.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="show" id="show" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="layers" id="layers">
+    <div class="wrap">
+      <div>
+        <h2>Built in layers</h2>
+        <p class="lead">Every good night starts below the surface. Tap a layer to see what it does.</p>
+        <div class="detail" id="detail"></div>
+      </div>
+      <div class="stack" id="stack"></div>
+    </div>
+  </section>
+
+  <section class="more" id="more">
+    <div class="wrap">
+      <div>
+        <h2>Pillows &amp; more</h2>
+        <p style="color:var(--mute);font-size:1.15rem">A good mattress is only half the story. Complete your bed with pillows and sleep accessories from Weekend.</p>
+      </div>
+      <ul>
+        <li>Pillows<span>Soft, supportive and easy to keep fresh.</span></li>
+        <li>Mattress protectors<span>Keep your mattress clean for longer.</span></li>
+        <li>And more<span>Ask us what’s available today.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="close">
+    <div class="wrap">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h2>Sleep in. Every day.</h2>
+      <a class="btn" href="#models">Choose your mattress</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> weekend. comfort has no days off!</span>
+    <span>Delhi, India</span>
+  </div>
+</footer>
+
+<script>
+/* ---------- EDIT THESE ---------- */
+const PHONE = "918826262067"; // country code + number, no "+"
+const MODELS = [
+  {name:"Royal ET",    img:"images/royal-et.jpg",    text:"A plush euro-top surface for a soft, cushioned feel."},
+  {name:"Everyday",    img:"images/everyday.jpg",    text:"A dependable, comfortable mattress for daily use."},
+  {name:"Hybrid",      img:"images/hybrid.jpg",      text:"A supportive core with a cushioned quilted top."},
+  {name:"Hybrid Plus", img:"images/hybrid-plus.jpg", text:"Our hybrid, with an extra layer of comfort."},
+  {name:"Natura",      img:"images/natura.jpg",      text:"Made with natural materials for a fresher sleep."}
+];
+const LAYERS = [
+  {n:"Quilted cover", t:"The surface you feel first. Soft to the touch and finished with careful stitching."},
+  {n:"Comfort layer", t:"Cushions your shoulders and hips so pressure points get relief."},
+  {n:"Support layer", t:"Keeps your spine in line so you wake up without stiffness."},
+  {n:"Base", t:"Gives the mattress its shape and strength, night after night."}
+];
+/* -------------------------------- */
+const $ = id => document.getElementById(id);
+const wa = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+
+/* ticker */
+const unit = `<span>comfort has no days off!<i class="mark" aria-hidden="true"><i></i><i></i><i></i></i></span>`;
+$("tick").innerHTML = unit.repeat(10);
+
+/* model showcase */
+function showModel(i){
+  const m = MODELS[i], nxt = MODELS[(i+1)%MODELS.length];
+  document.querySelectorAll("#tabs button").forEach((b,j)=>b.setAttribute("aria-selected", j===i));
+  $("show").innerHTML = `
+    <div class="pic"><img src="${m.img}" alt="${m.name} mattress"></div>
+    <div class="info">
+      <h3>${m.name}</h3>
+      <p>${m.text}</p>
+      <a class="btn" href="${wa("Hi Weekend! I'd like to know more about the " + m.name + " mattress.")}">Ask about ${m.name}</a>
+      <span class="next">Next: <a href="#models" data-i="${(i+1)%MODELS.length}" class="nx">${nxt.name}</a></span>
+    </div>`;
+  $("show").querySelector(".nx").onclick = e => {e.preventDefault(); showModel(+e.target.dataset.i)};
+}
+$("tabs").innerHTML = MODELS.map((m,i)=>`<button role="tab" aria-selected="false" data-i="${i}">${m.name}</button>`).join("");
+$("tabs").onclick = e => {const b=e.target.closest("button"); if(b) showModel(+b.dataset.i)};
+showModel(0);
+
+/* layers */
+$("stack").innerHTML = LAYERS.map((l,i)=>`<button aria-pressed="false" data-i="${i}">${l.n}</button>`).join("");
+function pick(i){
+  document.querySelectorAll("#stack button").forEach((b,j)=>b.setAttribute("aria-pressed", j===i));
+  $("detail").innerHTML = `<b>${LAYERS[i].n}</b>${LAYERS[i].t}`;
+}
+$("stack").onclick = e => {const b=e.target.closest("button"); if(b) pick(+b.dataset.i)};
+pick(1);
+$("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
